@@ -3,7 +3,7 @@
 GameDock is a full-screen game launcher for Windows. It finds the games on your PC, fetches their artwork, and starts them from one place with a keyboard, mouse or controller.
 
 <p align="center">
-  <a href="https://github.com/attique5/GameDock/releases/latest"><b>Download for Windows</b></a> &nbsp;|&nbsp; <a href="docs/demo.mp4">Watch the video</a> &nbsp;|&nbsp; <a href="#features">Features</a> &nbsp;|&nbsp; <a href="#screenshots">Screenshots</a>
+  <a href="https://github.com/attique5/GameDock/releases/latest"><b>Download for Windows</b></a> &nbsp;|&nbsp; <a href="#video">Watch the video</a> &nbsp;|&nbsp; <a href="#features">Features</a> &nbsp;|&nbsp; <a href="#screenshots">Screenshots</a>
 </p>
 
 ![GameDock demo](docs/demo.gif)
@@ -36,9 +36,7 @@ You need Windows 10 or 11, 64-bit. No administrator rights are needed. To remove
 
 ## Video
 
-[![Watch the GameDock video](docs/home.jpg)](docs/demo.mp4)
-
-Click the image to watch the 41 second demo.
+https://github.com/user-attachments/assets/6f356776-42b3-4ee6-83d5-a15d71edbb29
 
 ## Screenshots
 
