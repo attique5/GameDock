@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" role="img" aria-label="GameDock. All your games, one screen.">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#141c28"/><stop offset="1" stop-color="#080b11"/></linearGradient>
+    <radialGradient id="lime"><stop stop-color="#c5f277" stop-opacity=".34"/><stop offset="1" stop-color="#c5f277" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cyan"><stop stop-color="#6fe3f5" stop-opacity=".3"/><stop offset="1" stop-color="#6fe3f5" stop-opacity="0"/></radialGradient>
+    <linearGradient id="a" x2="1" y2="1"><stop stop-color="#ff5f6d"/><stop offset="1" stop-color="#7b1fa2"/></linearGradient>
+    <linearGradient id="b" x2="1" y2="1"><stop stop-color="#ffe259"/><stop offset="1" stop-color="#ff7a18"/></linearGradient>
+    <linearGradient id="c" x2="1" y2="1"><stop stop-color="#43e8d8"/><stop offset="1" stop-color="#2447b5"/></linearGradient>
+    <linearGradient id="d" x2="1" y2="1"><stop stop-color="#c5f277"/><stop offset="1" stop-color="#16794c"/></linearGradient>
+    <linearGradient id="e" x2="1" y2="1"><stop stop-color="#b79cff"/><stop offset="1" stop-color="#3a2a9c"/></linearGradient>
+    <linearGradient id="shine"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="frame"><rect width="1280" height="420" rx="28"/></clipPath>
+    <clipPath id="btn"><rect x="96" y="298" width="196" height="54" rx="13"/></clipPath>
+    <clipPath id="card"><rect width="156" height="224" rx="16"/></clipPath>
+    <g id="art" clip-path="url(#card)"><path d="M0 150Q40 105 80 138T156 118V224H0z" fill="#000" opacity=".2"/><path d="M0 182Q50 142 96 172T156 160V224H0z" fill="#000" opacity=".26"/><circle cx="114" cy="50" r="19" fill="#fff" opacity=".6"/></g>
+  </defs>
+  <style>
+    text { font-family: Inter, 'Segoe UI', system-ui, -apple-system, sans-serif; fill: #fff }
+    .drift { animation: drift 14s ease-in-out infinite alternate } .drift.two { animation-duration: 18s; animation-direction: alternate-reverse }
+    @keyframes drift { to { transform: translate(120px, -40px) } }
+    .layer { fill: none; stroke: #c5f277; stroke-width: 5.6; stroke-linecap: round; stroke-linejoin: round; animation: drop 7s cubic-bezier(.2, .9, .25, 1) infinite }
+    .l2 { animation-delay: .12s } .l3 { animation-delay: .24s }
+    @keyframes drop { 0% { opacity: 0; transform: translateY(-46px) } 10%, 94% { opacity: 1; transform: none } 100% { opacity: 0; transform: translateY(10px) } }
+    .card { animation: float 6s ease-in-out infinite } .c2 { animation-delay: -1.2s } .c3 { animation-delay: -2.4s } .c4 { animation-delay: -3.6s } .c5 { animation-delay: -4.8s }
+    @keyframes float { 50% { transform: translateY(-5px) } }
+    .pick { fill: none; stroke: #c5f277; stroke-width: 4; animation: pick 10s cubic-bezier(.6, 0, .2, 1) infinite }
+    @keyframes pick { 0%, 16% { transform: translate(0, 0) } 20%, 36% { transform: translate(116px, -26px) } 40%, 56% { transform: translate(232px, -42px) } 60%, 76% { transform: translate(348px, -26px) } 80%, 96% { transform: translate(464px, 0) } 100% { transform: translate(0, 0) } }
+    .sweep { animation: sweep 3.6s ease-in-out infinite } @keyframes sweep { 0%, 50% { transform: translateX(-140px) } 100% { transform: translateX(260px) } }
+    .p { fill: #c5f277; animation: rise 9s linear infinite } @keyframes rise { 0% { opacity: 0; transform: translateY(60px) } 25%, 70% { opacity: .75 } 100% { opacity: 0; transform: translateY(-330px) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } .p, .sweep { display: none } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="420" fill="url(#bg)"/>
+    <ellipse class="drift" cx="180" cy="420" rx="460" ry="300" fill="url(#lime)"/>
+    <ellipse class="drift two" cx="1080" cy="10" rx="480" ry="290" fill="url(#cyan)"/>
+    <g>
+      <circle class="p" cx="70" cy="380" r="2.500"/><circle class="p" cx="210" cy="400" r="3.500" style="animation-delay:-2s"/><circle class="p" cx="370" cy="390" r="2" style="animation-delay:-5s"/><circle class="p" cx="520" cy="400" r="3" style="animation-delay:-3.300s"/><circle class="p" cx="660" cy="380" r="2" style="animation-delay:-7s"/><circle class="p" cx="800" cy="400" r="3" style="animation-delay:-1s"/><circle class="p" cx="960" cy="390" r="2.500" style="animation-delay:-6s"/><circle class="p" cx="1120" cy="400" r="3.500" style="animation-delay:-4s"/><circle class="p" cx="1220" cy="380" r="2" style="animation-delay:-8s"/>
+    </g>
+    <g transform="translate(92 58)">
+      <path class="layer l3" d="M8 60l36 18 36-18"/><path class="layer l2" d="M8 43l36 18 36-18"/><path class="layer" d="M44 8L8 26l36 18 36-18z"/>
+    </g>
+    <text x="92" y="212" font-size="74" font-weight="800" letter-spacing="-2.500">GameDock</text>
+    <text x="96" y="256" font-size="24" style="fill:#b9c1cc">All your games, one screen.</text>
+    <g clip-path="url(#btn)"><rect x="96" y="298" width="196" height="54" fill="#c5f277"/><rect class="sweep" x="96" y="298" width="90" height="54" fill="url(#shine)"/></g>
+    <path d="M128 314l20 11-20 11z" fill="#131a08"/><text x="162" y="333" font-size="21" font-weight="700" style="fill:#131a08">Play game</text>
+    <g transform="translate(616 118)">
+      <g transform="translate(0 42)"><g class="card"><rect width="156" height="224" rx="16" fill="url(#a)"/><use href="#art"/></g></g>
+      <g transform="translate(116 16)"><g class="card c2"><rect width="156" height="224" rx="16" fill="url(#b)" stroke="#0b1018" stroke-width="4"/><use href="#art"/></g></g>
+      <g transform="translate(232 0)"><g class="card c3"><rect width="156" height="224" rx="16" fill="url(#c)" stroke="#0b1018" stroke-width="4"/><use href="#art"/></g></g>
+      <g transform="translate(348 16)"><g class="card c4"><rect width="156" height="224" rx="16" fill="url(#d)" stroke="#0b1018" stroke-width="4"/><use href="#art"/></g></g>
+      <g transform="translate(464 42)"><g class="card c5"><rect width="156" height="224" rx="16" fill="url(#e)" stroke="#0b1018" stroke-width="4"/><use href="#art"/></g></g>
+      <g transform="translate(-7 35)"><rect class="pick" width="170" height="238" rx="22"/></g>
+    </g>
+  </g>
+</svg>
