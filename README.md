@@ -15,7 +15,10 @@ GameDock is a full-screen game launcher for Windows. It finds the games on your 
 - **Artwork included:** covers, 4K backgrounds, logos, screenshots and trailers from Steam. Games that are not on Steam get generated art, or you can use your own images.
 - **Animated throughout:** WebGL artwork transitions, parallax, cover-to-page morphs and a launch screen. All of it can be turned off.
 - **Play time and average FPS:** Steam play time is read from Steam, other games are timed by GameDock. FPS is recorded while [RTSS](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/) is running.
-- **Controller support**, dark and light themes, accent colours, favourites, search, stats and power options.
+- **Save backups:** saves are copied after you play, the last 10 versions of each game are kept, and any of them can be restored.
+- **Your screenshots:** pictures taken with Steam, NVIDIA, AMD or the Windows Game Bar appear on the game page.
+- **Updates inside the app:** GameDock tells you when a new version is out and installs it when you click Update.
+- **Controller support**, dark, light, black and game-coloured themes, accent colours, favourites, search, stats and power options.
 
 ## Install
 
@@ -32,6 +35,7 @@ You need Windows 10 or 11, 64-bit. No administrator rights are needed. To remove
 - **Play:** choose a game with the arrow keys, press Enter to open its page, then Enter again to play.
 - **Add an offline game:** press **+** at the top, choose **Offline or custom game**, and pick its `.exe`. To add many at once, choose **Folder of offline games**.
 - **Fix artwork or a name:** open the game, press the **three dots**, then **Change artwork** or **Rename**.
+- **Restore a save:** open the game, press the **three dots**, then **Save backups**. If no save folder was found, choose it there once.
 - **Change the look:** open **Settings** for theme, accent colour, animations, trailers and sounds.
 
 ## Video
@@ -66,6 +70,6 @@ Play time and FPS in these images are sample data.
 
 ## Privacy
 
-Your library and settings are in `%APPDATA%\GameDock`. GameDock contacts only Steam's public store servers, to look up games and download artwork.
+Your library and settings are in `%APPDATA%\GameDock`. Save backups stay on your PC, in the folder shown in Settings. GameDock contacts only Steam's public store servers, to look up games and download artwork, and GitHub, to look for new versions.
 
 Game names, logos and artwork belong to their owners. GameDock is not affiliated with Valve or any other store.
